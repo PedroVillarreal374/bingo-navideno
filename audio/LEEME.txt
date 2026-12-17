@@ -1,0 +1,24 @@
+Coloca aquí los 20 audios (mp3) con estos nombres exactos:
+
+01-aires-de-navidad.mp3
+02-cantares-de-navidad.mp3
+03-mi-burrito-sabanero.mp3
+04-a-belen-pastores.mp3
+05-pastores-venid.mp3
+06-brisas-de-diciembre.mp3
+07-mensaje-de-navidad.mp3
+08-zagalillo.mp3
+09-campana-sobre-campana.mp3
+10-navidad-binomio.mp3
+11-el-seis-chorreao.mp3
+12-bomba-en-navidad.mp3
+13-el-tamborilero.mp3
+14-los-peces-en-el-rio.mp3
+15-nino-dios.mp3
+16-tutaina.mp3
+17-cuatro-fiestas.mp3
+18-bella-es-la-navidad.mp3
+19-noche-de-paz.mp3
+20-navidad-aguila-roja.mp3
+
+(También se aceptan .m4a, .wav y .ogg.)
