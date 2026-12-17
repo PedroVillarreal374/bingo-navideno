@@ -3,7 +3,7 @@
 Bingo con canciones navideñas para jugar en local, sin internet. Los cartones se imprimen (`cartones/cartones.pdf`) y el sorteo se hace en pantalla: una rueda de bingo suelta una bolita, se abre y suena un fragmento de 3 segundos de la canción antes de revelar su nombre.
 
 ## Uso
-1. Copia los 20 audios en `audio/` con los nombres de `audio/LEEME.txt` (no están en el repositorio).
+1. Los 20 audios van en `audio/` con los nombres de `audio/LEEME.txt`.
 2. Abre `index.html` en Chrome o Edge.
 
 ## Archivos
